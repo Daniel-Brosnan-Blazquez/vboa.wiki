@@ -26,3 +26,6 @@ BOA software architecture is as follows:
     The production web server is based on [gunicorn](https://gunicorn.org/).
 
 BOA comes with a warranty of minimum functioning through automatic testing which provides code coverage analysis:
+
+![image2020-3-12_11-37-56](https://github.com/user-attachments/assets/c350b322-b6da-4f33-bce6-153b37eb1c08)
+![image2020-3-12_11-38-24](https://github.com/user-attachments/assets/3636adad-bd32-4a10-ba06-16d1cae06515)
