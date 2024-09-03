@@ -1,6 +1,6 @@
 BOA , which stands for Business Operation Analysis, is a component to serve as a tool for supporting analysis services on systems which generate multiple different types of events and need traceability on the data to be analyzed and dynamism to respond to different needs over time.
 
-The system is supporting different types of data linked between each other (segments of time, timestamps, booleans, doubles, texts, geometries, references, gauges, metrics, ...) giving the possibility of going from the bottom to the top of the data model representing the system being analyzed.
+The system is supporting different types of data linked between each other (segments of time, timestamps, booleans, doubles, texts, geometries, references, gauges, metrics, counters, ...) giving the possibility of going from the bottom to the top of the data model representing the system being analyzed.
 
 The component supports data-driven analysis which allows real-time assessments to answer to operational needs.
 
