@@ -6,6 +6,8 @@ The component supports data-driven analysis which allows real-time assessments t
 
 The component is modular and can grow based on the use cases identified.
 
+![image2020-3-12_11-13-44](https://github.com/user-attachments/assets/2297a6e5-f4f2-4edb-bfc5-7d4a2d6fbc82)
+
 BOA has been, and is currently being used, mainly for the monitoring of space related missions (Sentinel-2 was the initial mission for which BOA was applied).
 
 BOA software architecture is as follows:
