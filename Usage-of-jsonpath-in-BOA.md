@@ -55,13 +55,3 @@ jsonpath("$.events[?values[?name=='status' & value=='MISSING']] ").find(data)
 ```
 jsonpath("$.events[?values[?name=='status' & value=='MISSING']] ").find(dhus_product_completeness_l1_slc_events)|map(attribute="value")|get_timeline_duration_from_events_json
 ```
-
-
-
-
-
-
-*****
-
-[[category.storage-team]] 
-[[category.confluence]] 
