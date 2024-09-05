@@ -8,10 +8,3 @@
     So a proposed solution could be to remove lock files which were not used in a week after locking them.
 
     The race condition during this operation in this system should be really remote to non-existent.
-
-
-
-*****
-
-[[category.storage-team]] 
-[[category.confluence]] 
